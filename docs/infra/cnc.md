@@ -18,6 +18,12 @@ When operating the machine:
 
 # Electronics information
 
+## Controller board
+The controller is a Makerbase **MKS TinyBee** (ESP32 based), bought in March 2025. It runs grblHAL and sends step/direction signals to the external DM556 drivers described below.
+- User manual (local copy): [MKS TinyBee V1.0 User Manual](files/cnc_mks-tinybee-v1.0-user-manual.pdf)
+- Source: https://github.com/makerbase-mks/MKS-TinyBee
+- Bought from the Makerbase Official Store on AliExpress, listing "Makerbase MKS TinyBee", variant "Suit 3", €30.79.
+
 ## Stepper motor specifications
 - **Voltage drop: 4.8V**: We can power the stepper motors with way higher voltages, this is just the back EMF voltage that the power suppy needs to overcome.
 - **Max current per phase (RMS): 2.1A**: This is the max current that is allowed trough one winding. This is the RMS value which means the true max rated peak current is 3A.
